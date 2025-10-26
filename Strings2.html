@@ -1,0 +1,41 @@
+<!-- 
+ Author:Deonta Wallace
+ Assignment: Palindrome Checker
+ Description:This webpage takes user input and checks if it's a palindrome
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Palindrome Checker</title>
+<link
+href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+rel="stylesheet">
+<style>
+body { background: linear-gradient(135deg, #f0f9ff 0%, #e6fffa 100%); font-family:
+"Inter", sans-serif; }
+.card { max-width: 600px; background: white; border-radius: 16px; padding: 24px;
+margin: 50px auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+input, button { padding: 10px; font-size: 1rem; border-radius: 8px; margin-top: 10px; }
+.btn-primary { background: #2563eb; color: white; border: none; }
+.btn-ghost { background: transparent; border: 1px solid #ccc; }
+</style>
+</head>
+<body>
+<div class="card">
+<h1>Palindrome Checker</h1>
+<form id="palForm" novalidate>
+<label for="userText">Enter a word or phrase:</label>
+<input id="userText" name="userText" type="text" placeholder="e.g. Race car" required
+/>
+<button id="submitBtn" class="btn-primary" type="submit">Check
+Palindrome</button>
+<button id="doneBtn" class="btn-ghost" type="button">I'm Done</button>
+</form>
+<div id="messages"></div>
+</div>
+<script src="Checkers.js"></script>
+</body>
+</html>
